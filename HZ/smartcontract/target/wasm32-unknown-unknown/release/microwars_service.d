@@ -1,0 +1,1 @@
+/mnt/c/Users/Admin/Documents/trae_projects/HZ/smartcontract/target/wasm32-unknown-unknown/release/microwars_service.wasm: /mnt/c/Users/Admin/Documents/trae_projects/HZ/smartcontract/src/lib.rs /mnt/c/Users/Admin/Documents/trae_projects/HZ/smartcontract/src/service.rs /mnt/c/Users/Admin/Documents/trae_projects/HZ/smartcontract/src/state.rs

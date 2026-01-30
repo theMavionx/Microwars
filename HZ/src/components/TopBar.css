@@ -1,0 +1,144 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&display=swap');
+
+.top-hud-container {
+    position: absolute;
+    top: 15px;
+    /* Moved UP from 40px */
+    left: 50%;
+    transform: translateX(-50%) scale(1.3);
+    /* Scaled up by 30% */
+    display: flex;
+    align-items: center;
+    /* Center vertically so bars connect to middle of clock */
+    justify-content: center;
+    width: auto;
+    z-index: 100;
+    pointer-events: none;
+    font-family: 'Cinzel', serif;
+    filter: drop-shadow(0 5px 5px rgba(0, 0, 0, 0.8));
+    /* Global shadow for the shape */
+    transform-origin: top center;
+    /* Ensure it scales from the top */
+}
+
+/* Common style for the side bars */
+.team-bar {
+    width: 220px;
+    height: 36px;
+    /* Thinner than clock */
+    background: linear-gradient(to bottom, #1a1a1a, #0a0a0a);
+    border: 1px solid #8a6e34;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #e0e0e0;
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+    position: relative;
+}
+
+.team-bar.blue-team {
+    border-right: none;
+    margin-right: -4px;
+    /* Slight overlap */
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 10px 100%, 0 80%);
+    /* Cut bottom left corner */
+    padding-left: 10px;
+}
+
+.team-bar.red-team {
+    border-left: none;
+    margin-left: -4px;
+    /* Slight overlap */
+    clip-path: polygon(0 0, 100% 0, 100% 80%, 90% 100%, 0 100%);
+    /* Cut bottom right corner */
+    padding-right: 10px;
+}
+
+.center-panel {
+    z-index: 10;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    top: -2px;
+    /* Slight offset up to align perfectly */
+}
+
+.timer-box {
+    background: #111;
+    width: 140px;
+    height: 60px;
+    /* Taller and prominent */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    position: relative;
+
+    /* The Beveled / "Plaque" Shape */
+    clip-path: polygon(15% 0%, 85% 0%,
+            100% 15%, 100% 85%,
+            85% 100%, 15% 100%,
+            0% 85%, 0% 15%);
+}
+
+/* To simulate the gold border on a clipped shape, we use a pseudo-element behind it */
+.timer-box::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: #c5a059;
+    /* Gold border color */
+    z-index: -1;
+}
+
+/* The inner content background */
+.timer-box::after {
+    content: '';
+    position: absolute;
+    inset: 3px;
+    /* Border thickness */
+    background: linear-gradient(135deg, #222, #000);
+    clip-path: polygon(15% 0%, 85% 0%,
+            100% 15%, 100% 85%,
+            85% 100%, 15% 100%,
+            0% 85%, 0% 15%);
+    z-index: -1;
+}
+
+.timer-label {
+    font-size: 14px;
+    color: #ffd700;
+    font-weight: 900;
+    letter-spacing: 1px;
+    z-index: 2;
+}
+
+.timer-value {
+    font-size: 32px;
+    color: #fff;
+    font-weight: 700;
+    line-height: 1;
+    z-index: 2;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+}
+
+.round-pill {
+    position: absolute;
+    bottom: -25px;
+    /* Hang below */
+    background: #0a0a0a;
+    border: 1px solid #8a6e34;
+    padding: 2px 20px;
+    /* Fancy shape for round pill too */
+    clip-path: polygon(10% 0, 90% 0, 100% 50%, 90% 100%, 10% 100%, 0% 50%);
+    color: #ccc;
+    font-size: 11px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    width: 100px;
+    text-align: center;
+}

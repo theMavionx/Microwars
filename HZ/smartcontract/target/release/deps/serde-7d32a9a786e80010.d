@@ -1,0 +1,14 @@
+/mnt/c/Users/Admin/Documents/trae_projects/HZ/smartcontract/target/release/deps/libserde-7d32a9a786e80010.rmeta: /home/egor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /home/egor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /home/egor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /home/egor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /home/egor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /mnt/c/Users/Admin/Documents/trae_projects/HZ/smartcontract/target/release/build/serde-9fd07cf93086e812/out/private.rs
+
+/mnt/c/Users/Admin/Documents/trae_projects/HZ/smartcontract/target/release/deps/libserde-7d32a9a786e80010.rlib: /home/egor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /home/egor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /home/egor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /home/egor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /home/egor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /mnt/c/Users/Admin/Documents/trae_projects/HZ/smartcontract/target/release/build/serde-9fd07cf93086e812/out/private.rs
+
+/mnt/c/Users/Admin/Documents/trae_projects/HZ/smartcontract/target/release/deps/serde-7d32a9a786e80010.d: /home/egor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /home/egor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /home/egor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /home/egor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /home/egor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /mnt/c/Users/Admin/Documents/trae_projects/HZ/smartcontract/target/release/build/serde-9fd07cf93086e812/out/private.rs
+
+/home/egor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs:
+/home/egor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs:
+/home/egor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs:
+/home/egor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs:
+/home/egor/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs:
+/mnt/c/Users/Admin/Documents/trae_projects/HZ/smartcontract/target/release/build/serde-9fd07cf93086e812/out/private.rs:
+
+# env-dep:OUT_DIR=/mnt/c/Users/Admin/Documents/trae_projects/HZ/smartcontract/target/release/build/serde-9fd07cf93086e812/out
